@@ -9,8 +9,8 @@ toggle.onclick=()=>{
  groups=simplified?datasets.sc:datasets.tc
  document.documentElement.lang=simplified?'zh-CN':'zh-HK'
  $('#work-title').textContent=simplified?'黄梁一梦':'黃梁一夢'
- document.title=simplified?'词港 · 香港流行歌词云':'詞港 · 香港流行歌詞雲'
- $('main').setAttribute('aria-label',simplified?'香港流行歌词云':'香港流行歌詞雲')
+ document.title=simplified?'黄梁一梦':'詞港 · 黃梁一夢'
+ $('main').setAttribute('aria-label',simplified?'林夕黄伟文流行歌词云':'林夕黃偉文流行歌詞雲')
  $('nav').setAttribute('aria-label',simplified?'词云控制':'詞雲控制')
  $('dialog button').setAttribute('aria-label',simplified?'关闭':'關閉')
  toggle.textContent=simplified?'简繁':'簡繁'
