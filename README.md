@@ -1,4 +1,4 @@
-# 黄粱一梦- A Dream of Two Wais
+# 黄梁一梦- A Dream of Two Wais
 
 林夕和黄伟文的歌词收录与词云统计。
 
