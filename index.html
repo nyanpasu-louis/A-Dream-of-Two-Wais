@@ -3,11 +3,11 @@
 <title>黃梁一夢 A Dream of Two Wais</title>
 <style>
 @font-face{font-family:MTRSung;src:url(res/MTRSung.TTF)}
-@font-face{font-family:AnthropicSerif;src:url(res/AnthropicSerif.otf)}
+@font-face{font-family:Newsreader;src:url("res/Newsreader-VariableFont_opsz,wght.ttf") format("truetype");font-weight:500 600;font-display:swap}
 @font-face{font-family:GenRyuMin;src:url(res/GenRyuMin2TC-M.otf)}
-html[lang="zh-CN"] body{font-family:AnthropicSerif,GenRyuMin,serif}
+html[lang="zh-CN"] body{font-family:Newsreader,GenRyuMin,serif}
 *{box-sizing:border-box}
-body{margin:0;background:#f8f4e9;color:#153c40;font:17px AnthropicSerif,MTRSung,serif}
+body{margin:0;background:#f8f4e9;color:#153c40;font:500 17px Newsreader,MTRSung,serif}
 main{position:fixed;inset:0;z-index:1}
 small{font-size:14px;letter-spacing:.06em}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
@@ -34,7 +34,7 @@ h1{margin:0;padding:9px 14px;font:inherit}
  nav .cloud-controls button{flex:1 1 0;min-width:0;padding-inline:3px}
  main #cloud{bottom:176px}
 }
-h1 strong{font-weight:700}
+strong,b{font-weight:600}
 @media(max-width:800px){
  h1{padding:6px 10px;font-size:clamp(13px,4vw,15px)}
 
@@ -59,7 +59,7 @@ dialog h2{overflow-wrap:anywhere;font-size:clamp(26px,5vw,40px)}
 .back{margin-bottom:14px}
 dialog::backdrop{background:#0e323866}
 dialog form button{float:right;font-size:26px}
-h2{font-size:44px;font-weight:400;margin:0;color:#b63724}
+h2{font-size:44px;font-weight:500;margin:0;color:#b63724}
 .song-list{max-height:60dvh;overflow-y:auto;margin-top:16px;border-top:1px dashed #285653;overscroll-behavior:contain}
 article{padding:16px 10px 16px 0;overflow-wrap:anywhere}
 article+article{border-top:1px dashed #879b90}
